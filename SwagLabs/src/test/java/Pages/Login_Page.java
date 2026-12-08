@@ -23,6 +23,7 @@ public class Login_Page {
 		driver.findElement(usernamefield).sendKeys(username);
 		driver.findElement(passwordfield).sendKeys(password);
 		driver.findElement(loginbutton).click();
+		//loginvalid
 	}
 	public void enterpassword(String password)
 	{
